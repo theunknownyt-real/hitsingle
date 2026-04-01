@@ -1,120 +1,616 @@
 <!DOCTYPE html>
-
-
-<!-- Ultimate Game Stash file--> 
+<!-- Ultimate Game Stash file-->
 <!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
-
 
 <html lang="en">
 <head>
-	<base href="https://cdn.jsdelivr.net/gh/waycrosspublicmedia/fnf@00d21c48bb912e5b6b3373ca21c793c135aae5d8/hits/">
-	<meta charset="utf-8">
-	
-	<title>Hit Single Real</title>
-	
-	<meta id="viewport" name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-	<meta name="apple-mobile-web-app-capable" content="yes">
+  <base href="https://cdn.jsdelivr.net/gh/waycrosspublicmedia/fnf@00d21c48bb912e5b6b3373ca21c793c135aae5d8/hits/">
+  <meta charset="utf-8">
+  <title>Hit Single Real</title>
+  <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="shortcut icon" type="image/png" href="./favicon.png">
 
-	<link rel="shortcut icon" type="image/png" href="./favicon.png">
-	
-	
-	<script type="text/javascript" src="./hitsingle2.js"></script>
-	
-	<script>
-		window.addEventListener ("touchmove", function (event) { event.preventDefault (); }, { capture: false, passive: false });
-		if (typeof window.devicePixelRatio != 'undefined' && window.devicePixelRatio > 2) {
-			var meta = document.getElementById ("viewport");
-			meta.setAttribute ('content', 'width=device-width, initial-scale=' + (2 / window.devicePixelRatio) + ', user-scalable=no');
-		}
-		window.addEventListener("keydown", function(e) {if(["Space","ArrowUp","ArrowDown","ArrowLeft","ArrowRight"].indexOf(e.code) > -1) {e.preventDefault(); }}, false);
-	</script>
-	
-	<style>
-		html,body { margin: 0; padding: 0; height: 100%; overflow: hidden; }
-		#openfl-content { background: #000000; width: 100%; height: 100%; }
-		@font-face {
-			font-family: '911 Porscha';
-			src: url('assets/fonts/911porscha.eot?#iefix') format('embedded-opentype'),
-			url('assets/fonts/911porscha.ttf') format('truetype');
-			font-weight: normal;
-			font-style: normal;
-		}
-		@font-face {
-			font-family: 'Fixedsys Excelsior 3.01';
-			src: url('assets/fonts/Castellar.eot?#iefix') format('embedded-opentype'),
-			url('assets/fonts/Castellar.woff') format('woff'),
-			url('assets/fonts/Castellar.ttf') format('truetype'),
-			url('assets/fonts/Castellar.svg#Fixedsys%20Excelsior%203.01') format('svg');
-			font-weight: normal;
-			font-style: normal;
-		}
-		@font-face {
-			font-family: 'Code Bold';
-			src: url('assets/fonts/CODE Bold.eot?#iefix') format('embedded-opentype'),
-			url('assets/fonts/CODE Bold.woff') format('woff'),
-			url('assets/fonts/CODE Bold.otf') format('truetype');
-			font-weight: normal;
-			font-style: normal;
-		}
-		@font-face {
-			font-family: 'Pixel Arial 11 Bold';
-			src: url('assets/fonts/pixel.eot?#iefix') format('embedded-opentype'),
-			url('assets/fonts/pixel.woff') format('woff'),
-			url('assets/fonts/pixel.otf') format('truetype');
-			font-weight: normal;
-			font-style: normal;
-		}
-		@font-face {
-			font-family: 'Krabby Patty';
-			src: url('assets/fonts/sponge.eot?#iefix') format('embedded-opentype'),
-			url('assets/fonts/sponge.woff') format('woff'),
-			url('assets/fonts/sponge.ttf') format('truetype'),
-			url('assets/fonts/sponge.svg#Krabby%20Patty') format('svg');
-			font-weight: normal;
-			font-style: normal;
-		}
-		@font-face {
-			font-family: 'VCR OSD Mono';
-			src: url('assets/fonts/vcr.eot?#iefix') format('embedded-opentype'),
-			url('assets/fonts/vcr.woff') format('woff'),
-			url('assets/fonts/vcr.ttf') format('truetype'),
-			url('assets/fonts/vcr.svg#VCR%20OSD%20Mono') format('svg');
-			font-weight: normal;
-			font-style: normal;
-		}
-		@font-face {
-			font-family: 'Nokia Cellphone FC Small';
-			src: url('flixel/fonts/nokiafc22.eot?#iefix') format('embedded-opentype'),
-			url('flixel/fonts/nokiafc22.woff') format('woff'),
-			url('flixel/fonts/nokiafc22.ttf') format('truetype'),
-			url('flixel/fonts/nokiafc22.svg#Nokia%20Cellphone%20FC%20Small') format('svg');
-			font-weight: normal;
-			font-style: normal;
-		}
-		@font-face {
-			font-family: 'Monsterrat';
-			src: url('flixel/fonts/monsterrat.eot?#iefix') format('embedded-opentype'),
-			url('flixel/fonts/monsterrat.woff') format('woff'),
-			url('flixel/fonts/monsterrat.ttf') format('truetype'),
-			url('flixel/fonts/monsterrat.svg#Monsterrat') format('svg');
-			font-weight: normal;
-			font-style: normal;
-		}
+  <script type="text/javascript" src="./hitsingle2.js"></script>
+  <script>
+    window.addEventListener("touchmove", function (event) { event.preventDefault(); }, { capture: false, passive: false });
+    if (typeof window.devicePixelRatio != 'undefined' && window.devicePixelRatio > 2) {
+      var meta = document.getElementById("viewport");
+      meta.setAttribute('content', 'width=device-width, initial-scale=' + (2 / window.devicePixelRatio) + ', user-scalable=no');
+    }
+    window.addEventListener("keydown", function (e) { if (["Space", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].indexOf(e.code) > -1) { e.preventDefault(); } }, false);
+  </script>
 
-	</style>
-	
+  <style>
+    /* ===== FONT FACES (game assets) ===== */
+    @font-face { font-family:'911 Porscha'; src:url('assets/fonts/911porscha.eot?#iefix') format('embedded-opentype'),url('assets/fonts/911porscha.ttf') format('truetype'); }
+    @font-face { font-family:'Fixedsys Excelsior 3.01'; src:url('assets/fonts/Castellar.eot?#iefix') format('embedded-opentype'),url('assets/fonts/Castellar.woff') format('woff'),url('assets/fonts/Castellar.ttf') format('truetype'),url('assets/fonts/Castellar.svg#Fixedsys%20Excelsior%203.01') format('svg'); }
+    @font-face { font-family:'Code Bold'; src:url('assets/fonts/CODE Bold.eot?#iefix') format('embedded-opentype'),url('assets/fonts/CODE Bold.woff') format('woff'),url('assets/fonts/CODE Bold.otf') format('truetype'); }
+    @font-face { font-family:'Pixel Arial 11 Bold'; src:url('assets/fonts/pixel.eot?#iefix') format('embedded-opentype'),url('assets/fonts/pixel.woff') format('woff'),url('assets/fonts/pixel.otf') format('truetype'); }
+    @font-face { font-family:'Krabby Patty'; src:url('assets/fonts/sponge.eot?#iefix') format('embedded-opentype'),url('assets/fonts/sponge.woff') format('woff'),url('assets/fonts/sponge.ttf') format('truetype'),url('assets/fonts/sponge.svg#Krabby%20Patty') format('svg'); }
+    @font-face { font-family:'VCR OSD Mono'; src:url('assets/fonts/vcr.eot?#iefix') format('embedded-opentype'),url('assets/fonts/vcr.woff') format('woff'),url('assets/fonts/vcr.ttf') format('truetype'),url('assets/fonts/vcr.svg#VCR%20OSD%20Mono') format('svg'); }
+    @font-face { font-family:'Nokia Cellphone FC Small'; src:url('flixel/fonts/nokiafc22.eot?#iefix') format('embedded-opentype'),url('flixel/fonts/nokiafc22.woff') format('woff'),url('flixel/fonts/nokiafc22.ttf') format('truetype'),url('flixel/fonts/nokiafc22.svg#Nokia%20Cellphone%20FC%20Small') format('svg'); }
+    @font-face { font-family:'Monsterrat'; src:url('flixel/fonts/monsterrat.eot?#iefix') format('embedded-opentype'),url('flixel/fonts/monsterrat.woff') format('woff'),url('flixel/fonts/monsterrat.ttf') format('truetype'),url('flixel/fonts/monsterrat.svg#Monsterrat') format('svg'); }
+
+    /* ===== RESET ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* ===== WIN2K DESKTOP ===== */
+    html, body {
+      width: 100%; height: 100%; overflow: hidden;
+      font-family: 'Tahoma', 'MS Sans Serif', Arial, sans-serif;
+      font-size: 11px;
+      background-color: #008080; /* classic Win2K teal */
+      /* subtle scanline texture */
+      background-image:
+        repeating-linear-gradient(
+          0deg,
+          transparent,
+          transparent 3px,
+          rgba(0,0,0,0.04) 3px,
+          rgba(0,0,0,0.04) 4px
+        );
+    }
+
+    /* ===== DESKTOP AREA ===== */
+    #desktop {
+      position: absolute;
+      inset: 0 0 28px 0; /* leave room for taskbar */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* ===== DESKTOP ICONS ===== */
+    .desktop-icons {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .desk-icon {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      cursor: pointer;
+      width: 68px;
+      padding: 4px;
+      border: 1px solid transparent;
+      user-select: none;
+    }
+    .desk-icon:hover {
+      background: rgba(255,255,255,0.15);
+      border-color: rgba(255,255,255,0.4);
+    }
+    .desk-icon svg {
+      width: 32px; height: 32px;
+    }
+    .desk-icon span {
+      color: #fff;
+      font-size: 11px;
+      text-align: center;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.85);
+      line-height: 1.3;
+    }
+
+    /* ===== CLASSIC WIN2K WINDOW ===== */
+    #win-window {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      width: min(1296px, calc(100vw - 16px));
+      height: calc(100vh - 56px); /* desktop minus taskbar & some margin */
+      max-height: 756px;
+
+      /* outer raised bevel — Win2K 3D look */
+      border-top:    2px solid #dfdfdf;
+      border-left:   2px solid #dfdfdf;
+      border-right:  2px solid #404040;
+      border-bottom: 2px solid #404040;
+      box-shadow:
+        inset 1px  1px 0 #ffffff,
+        inset -1px -1px 0 #808080,
+        2px 4px 12px rgba(0,0,0,0.5);
+    }
+
+    /* ===== TITLE BAR ===== */
+    #titlebar {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 3px 3px 4px;
+      /* Win2K active title gradient: navy → bright blue */
+      background: linear-gradient(90deg, #000080 0%, #1084d0 100%);
+      user-select: none;
+      cursor: default;
+      flex-shrink: 0;
+    }
+    #titlebar-icon {
+      width: 16px; height: 16px; flex-shrink: 0;
+    }
+    #titlebar-text {
+      flex: 1;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 0.3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    /* Window control buttons */
+    .win-btn {
+      width: 16px; height: 14px;
+      background: linear-gradient(180deg, #e0e0e0 0%, #c0c0c0 100%);
+      border-top:   1px solid #ffffff;
+      border-left:  1px solid #ffffff;
+      border-right: 1px solid #404040;
+      border-bottom:1px solid #404040;
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      position: relative;
+    }
+    .win-btn:active {
+      border-top:   1px solid #404040;
+      border-left:  1px solid #404040;
+      border-right: 1px solid #ffffff;
+      border-bottom:1px solid #ffffff;
+      background: linear-gradient(180deg, #c0c0c0 0%, #e0e0e0 100%);
+    }
+    .win-btn svg { width: 10px; height: 10px; pointer-events: none; }
+
+    /* ===== MENU BAR ===== */
+    #menubar {
+      background: #d4d0c8;
+      border-bottom: 1px solid #808080;
+      padding: 2px 4px;
+      display: flex;
+      gap: 0;
+      flex-shrink: 0;
+    }
+    .menu-item {
+      padding: 2px 6px;
+      font-size: 11px;
+      color: #000;
+      cursor: default;
+      user-select: none;
+    }
+    .menu-item:hover {
+      background: #000080;
+      color: #fff;
+    }
+    .menu-item span { text-decoration: underline; }
+
+    /* ===== TOOLBAR ===== */
+    #toolbar {
+      background: #d4d0c8;
+      border-bottom: 2px solid #808080;
+      padding: 2px 4px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+    .tb-sep {
+      width: 1px; height: 20px;
+      border-left: 1px solid #808080;
+      border-right: 1px solid #fff;
+      margin: 0 2px;
+    }
+    .tb-btn {
+      padding: 2px 6px;
+      background: linear-gradient(180deg, #e8e4dc 0%, #c8c4bc 100%);
+      border-top:   1px solid #ffffff;
+      border-left:  1px solid #ffffff;
+      border-right: 1px solid #404040;
+      border-bottom:1px solid #404040;
+      font-size: 11px;
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .tb-btn:active {
+      border-top:   1px solid #404040;
+      border-left:  1px solid #404040;
+      border-right: 1px solid #ffffff;
+      border-bottom:1px solid #ffffff;
+    }
+    .tb-label {
+      font-size: 11px;
+      color: #000;
+    }
+    #address-bar {
+      flex: 1;
+      height: 20px;
+      border-top:   1px solid #808080;
+      border-left:  1px solid #808080;
+      border-right: 1px solid #dfdfdf;
+      border-bottom:1px solid #dfdfdf;
+      padding: 0 4px;
+      font-size: 11px;
+      background: #fff;
+      color: #000;
+      outline: none;
+    }
+
+    /* ===== GAME CONTENT AREA ===== */
+    #content-area {
+      flex: 1;
+      background: #000;
+      position: relative;
+      overflow: hidden;
+    }
+    #openfl-content {
+      background: #000000;
+      width: 100%;
+      height: 100%;
+    }
+    #openfl-content canvas {
+      display: block;
+      width: 100% !important;
+      height: 100% !important;
+    }
+
+    /* ===== STATUS BAR ===== */
+    #statusbar {
+      background: #d4d0c8;
+      border-top: 1px solid #808080;
+      padding: 2px 6px;
+      display: flex;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+    .status-pane {
+      flex: 1;
+      border-top:   1px solid #808080;
+      border-left:  1px solid #808080;
+      border-right: 1px solid #fff;
+      border-bottom:1px solid #fff;
+      padding: 1px 4px;
+      font-size: 11px;
+      color: #000;
+    }
+
+    /* ===== TASKBAR ===== */
+    #taskbar {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      height: 28px;
+      background: linear-gradient(180deg, #d4d0c8 0%, #bab6ae 50%, #d4d0c8 100%);
+      border-top: 2px solid #ffffff;
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      padding: 2px 4px;
+      z-index: 9999;
+      user-select: none;
+    }
+
+    /* START BUTTON */
+    #start-btn {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      padding: 2px 8px 2px 6px;
+      height: 22px;
+      background: linear-gradient(180deg, #e0dcd4 0%, #b4b0a8 100%);
+      border-top:   1px solid #ffffff;
+      border-left:  1px solid #ffffff;
+      border-right: 1px solid #404040;
+      border-bottom:1px solid #404040;
+      font-size: 11px;
+      font-weight: bold;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      flex-shrink: 0;
+    }
+    #start-btn:active {
+      border-top:   1px solid #404040;
+      border-left:  1px solid #404040;
+      border-right: 1px solid #ffffff;
+      border-bottom:1px solid #ffffff;
+    }
+    #start-logo {
+      width: 14px; height: 14px;
+    }
+
+    /* TASKBAR SEPARATOR */
+    .tbar-sep {
+      width: 1px; height: 18px;
+      border-left: 1px solid #808080;
+      border-right: 1px solid #fff;
+      margin: 0 2px;
+      flex-shrink: 0;
+    }
+
+    /* ACTIVE TASK BUTTON */
+    .task-btn {
+      display: flex; align-items: center; gap: 3px;
+      padding: 0 8px;
+      height: 22px;
+      min-width: 120px; max-width: 180px;
+      background: linear-gradient(180deg, #c8c4bc 0%, #d4d0c8 100%);
+      border-top:   1px solid #404040;
+      border-left:  1px solid #404040;
+      border-right: 1px solid #ffffff;
+      border-bottom:1px solid #ffffff;
+      font-size: 11px;
+      cursor: pointer;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+    .task-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
+
+    /* SYSTEM TRAY */
+    #systray {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 0 4px;
+      height: 22px;
+      border-top:   1px solid #808080;
+      border-left:  1px solid #808080;
+      border-right: 1px solid #fff;
+      border-bottom:1px solid #fff;
+      background: linear-gradient(180deg, #bab6ae 0%, #c8c4bc 100%);
+    }
+    #systray svg { width: 14px; height: 14px; color: #000; }
+    #clock {
+      font-size: 11px;
+      color: #000;
+      padding-left: 4px;
+      min-width: 46px;
+      text-align: center;
+    }
+
+    /* ===== NOSCRIPT ===== */
+    #noscript-msg {
+      color: #fff;
+      background: #000080;
+      padding: 4px 8px;
+      font-size: 11px;
+      text-align: center;
+    }
+
+    /* ===== DESKTOP RIPPLE PATTERN (optional) ===== */
+    #desktop::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(ellipse 120% 80% at 50% 50%, rgba(0,100,100,0.25) 0%, transparent 70%);
+      pointer-events: none;
+    }
+  </style>
 </head>
 <body>
-	
-	<noscript>This webpage makes extensive use of JavaScript. Please enable JavaScript in your web browser to view this page.</noscript>
-	
-	<div id="openfl-content"></div>
-	
-	<script type="text/javascript">
-		lime.embed ("PsychEngine", "openfl-content", 1280, 720, { parameters: {} });
-	</script>
-	
-	<!-- You can find the sources of the game on the website gamebanana.com -->
-	
+
+  <!-- ===== DESKTOP ===== -->
+  <div id="desktop" role="main" aria-label="Windows 2000 Desktop">
+
+    <!-- Desktop Icons -->
+    <div class="desktop-icons" role="list" aria-label="Desktop icons">
+
+      <div class="desk-icon" role="listitem" tabindex="0" aria-label="My Computer">
+        <!-- Monitor icon -->
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="3" y="3" width="26" height="18" rx="1" fill="#c0c0c0" stroke="#808080" stroke-width="1"/>
+          <rect x="4" y="4" width="24" height="16" fill="#000080"/>
+          <rect x="10" y="21" width="12" height="3" fill="#c0c0c0" stroke="#808080" stroke-width="1"/>
+          <rect x="7" y="24" width="18" height="2" rx="1" fill="#c0c0c0" stroke="#808080" stroke-width="1"/>
+          <rect x="5" y="5" width="4" height="3" fill="#1084d0" opacity="0.5"/>
+        </svg>
+        <span>My Computer</span>
+      </div>
+
+      <div class="desk-icon" role="listitem" tabindex="0" aria-label="My Documents">
+        <!-- Folder icon -->
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M2 10 L2 27 L30 27 L30 10 Z" fill="#f0c040" stroke="#d09820" stroke-width="1"/>
+          <path d="M2 10 L12 10 L14 7 L2 7 Z" fill="#f0c040" stroke="#d09820" stroke-width="1"/>
+          <rect x="2" y="10" width="28" height="17" fill="#f0c040" stroke="#d09820" stroke-width="1"/>
+          <rect x="5" y="14" width="22" height="1" fill="#d09820" opacity="0.4"/>
+          <rect x="5" y="17" width="18" height="1" fill="#d09820" opacity="0.4"/>
+          <rect x="5" y="20" width="20" height="1" fill="#d09820" opacity="0.4"/>
+        </svg>
+        <span>My Documents</span>
+      </div>
+
+      <div class="desk-icon" role="listitem" tabindex="0" aria-label="Recycle Bin">
+        <!-- Trash icon -->
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M8 10 L24 10 L22 28 L10 28 Z" fill="#d4d0c8" stroke="#808080" stroke-width="1"/>
+          <rect x="6" y="8" width="20" height="3" rx="1" fill="#c0c0c0" stroke="#808080" stroke-width="1"/>
+          <rect x="12" y="6" width="8" height="3" rx="1" fill="#c0c0c0" stroke="#808080" stroke-width="1"/>
+          <line x1="13" y1="13" x2="12" y2="25" stroke="#808080" stroke-width="1"/>
+          <line x1="16" y1="13" x2="16" y2="25" stroke="#808080" stroke-width="1"/>
+          <line x1="19" y1="13" x2="20" y2="25" stroke="#808080" stroke-width="1"/>
+        </svg>
+        <span>Recycle Bin</span>
+      </div>
+
+    </div>
+
+    <!-- ===== WIN2K WINDOW ===== -->
+    <div id="win-window" role="region" aria-label="Hit Single Real application window">
+
+      <!-- Title Bar -->
+      <div id="titlebar" role="banner">
+        <!-- App icon in titlebar -->
+        <svg id="titlebar-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <rect width="16" height="16" fill="#000080"/>
+          <rect x="2" y="2" width="12" height="8" fill="#1084d0"/>
+          <rect x="3" y="3" width="10" height="6" fill="#000000"/>
+          <rect x="5" y="11" width="6" height="2" fill="#c0c0c0"/>
+          <rect x="3" y="13" width="10" height="1" fill="#c0c0c0"/>
+        </svg>
+
+        <span id="titlebar-text">Hit Single Real - Windows Media Player</span>
+
+        <!-- Window control buttons -->
+        <button class="win-btn" aria-label="Minimize" title="Minimize" onclick="minimizeWindow()">
+          <svg viewBox="0 0 10 10" fill="none" aria-hidden="true">
+            <rect x="1" y="7" width="8" height="2" fill="#000"/>
+          </svg>
+        </button>
+        <button class="win-btn" aria-label="Maximize" title="Maximize" onclick="maximizeWindow()">
+          <svg viewBox="0 0 10 10" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="8" height="8" stroke="#000" stroke-width="1.5" fill="none"/>
+            <rect x="1" y="1" width="8" height="2" fill="#000"/>
+          </svg>
+        </button>
+        <button class="win-btn" aria-label="Close" title="Close" style="margin-left:2px;" onclick="closeWindow()">
+          <svg viewBox="0 0 10 10" fill="none" aria-hidden="true">
+            <line x1="2" y1="2" x2="8" y2="8" stroke="#000" stroke-width="1.5"/>
+            <line x1="8" y1="2" x2="2" y2="8" stroke="#000" stroke-width="1.5"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Menu Bar -->
+      <nav id="menubar" aria-label="Application menu">
+        <div class="menu-item" tabindex="0"><span>F</span>ile</div>
+        <div class="menu-item" tabindex="0"><span>E</span>dit</div>
+        <div class="menu-item" tabindex="0"><span>V</span>iew</div>
+        <div class="menu-item" tabindex="0"><span>P</span>lay</div>
+        <div class="menu-item" tabindex="0"><span>T</span>ools</div>
+        <div class="menu-item" tabindex="0"><span>H</span>elp</div>
+      </nav>
+
+      <!-- Toolbar -->
+      <div id="toolbar" role="toolbar" aria-label="Navigation toolbar">
+        <button class="tb-btn" aria-label="Back">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+            <path d="M7 1 L2 5 L7 9" stroke="#000" stroke-width="1.5" fill="none"/>
+          </svg>
+        </button>
+        <button class="tb-btn" aria-label="Forward">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+            <path d="M3 1 L8 5 L3 9" stroke="#000" stroke-width="1.5" fill="none"/>
+          </svg>
+        </button>
+        <div class="tb-sep" aria-hidden="true"></div>
+        <span class="tb-label">Address:</span>
+        <input id="address-bar" type="text" value="C:\Games\HitSingle\index.html" readonly aria-label="Address bar"/>
+        <button class="tb-btn" aria-label="Go">Go</button>
+      </div>
+
+      <!-- Game Content -->
+      <div id="content-area">
+        <noscript><p id="noscript-msg">This webpage makes extensive use of JavaScript. Please enable JavaScript in your web browser to view this page.</p></noscript>
+        <div id="openfl-content" aria-label="Game content"></div>
+      </div>
+
+      <!-- Status Bar -->
+      <div id="statusbar" role="status" aria-live="polite">
+        <div class="status-pane">Done</div>
+        <div class="status-pane" style="flex:0 0 120px;">Local intranet</div>
+        <div class="status-pane" style="flex:0 0 80px; text-align:center;">100%</div>
+      </div>
+
+    </div><!-- /win-window -->
+
+  </div><!-- /desktop -->
+
+  <!-- ===== TASKBAR ===== -->
+  <div id="taskbar" role="navigation" aria-label="Taskbar">
+
+    <!-- Start Button -->
+    <button id="start-btn" aria-label="Start menu" title="Click here to begin.">
+      <!-- Windows flag logo (simplified 4-pane) -->
+      <svg id="start-logo" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+        <rect x="0" y="0" width="6" height="6" fill="#ff0000"/>
+        <rect x="8" y="0" width="6" height="6" fill="#00aa00"/>
+        <rect x="0" y="8" width="6" height="6" fill="#0000ff"/>
+        <rect x="8" y="8" width="6" height="6" fill="#ffaa00"/>
+      </svg>
+      <span>Start</span>
+    </button>
+
+    <div class="tbar-sep" aria-hidden="true"></div>
+
+    <!-- Active task -->
+    <button class="task-btn" aria-label="Hit Single Real - Windows Media Player, active window">
+      <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+        <rect width="14" height="14" fill="#000080"/>
+        <rect x="1" y="1" width="12" height="7" fill="#1084d0"/>
+        <rect x="2" y="2" width="10" height="5" fill="#000000"/>
+      </svg>
+      Hit Single Real
+    </button>
+
+    <!-- System Tray -->
+    <div id="systray" role="complementary" aria-label="System tray">
+      <!-- Volume icon -->
+      <svg viewBox="0 0 14 14" fill="none" aria-hidden="true" aria-label="Volume">
+        <path d="M2 5 L5 5 L8 2 L8 12 L5 9 L2 9 Z" fill="#000"/>
+        <path d="M9.5 4.5 Q11 7 9.5 9.5" stroke="#000" stroke-width="1.2" fill="none"/>
+        <path d="M11 3 Q13.5 7 11 11" stroke="#000" stroke-width="1.2" fill="none"/>
+      </svg>
+      <!-- Network icon -->
+      <svg viewBox="0 0 14 14" fill="none" aria-hidden="true" aria-label="Network">
+        <rect x="1" y="8" width="5" height="4" rx="0.5" fill="#000080"/>
+        <rect x="8" y="8" width="5" height="4" rx="0.5" fill="#000080"/>
+        <rect x="4" y="3" width="6" height="4" rx="0.5" fill="#1084d0"/>
+        <line x1="3.5" y1="8" x2="7" y2="7" stroke="#000" stroke-width="0.8"/>
+        <line x1="10.5" y1="8" x2="7" y2="7" stroke="#000" stroke-width="0.8"/>
+      </svg>
+      <!-- Clock -->
+      <div id="clock" aria-live="polite" aria-label="Current time">12:00</div>
+    </div>
+
+  </div><!-- /taskbar -->
+
+  <!-- ===== GAME EMBED ===== -->
+  <script type="text/javascript">
+    lime.embed("PsychEngine", "openfl-content", "100%", "100%", { parameters: {} });
+  </script>
+
+  <!-- ===== CLOCK SCRIPT ===== -->
+  <script>
+    function updateClock() {
+      var now = new Date();
+      var h = now.getHours();
+      var m = now.getMinutes();
+      var ampm = h >= 12 ? 'PM' : 'AM';
+      h = h % 12 || 12;
+      document.getElementById('clock').textContent =
+        h + ':' + (m < 10 ? '0' : '') + m + ' ' + ampm;
+    }
+    updateClock();
+    setInterval(updateClock, 10000);
+
+    // Window control stubs
+    function minimizeWindow() {
+      var w = document.getElementById('win-window');
+      w.style.opacity = w.style.opacity === '0' ? '1' : '0';
+      w.style.transition = 'opacity 0.15s';
+    }
+    function maximizeWindow() {
+      var w = document.getElementById('win-window');
+      if (w.style.width === '100%') {
+        w.style.width = '';
+        w.style.height = '';
+        w.style.maxHeight = '';
+      } else {
+        w.style.width = '100%';
+        w.style.height = '100%';
+        w.style.maxHeight = '100%';
+      }
+    }
+    function closeWindow() {
+      var w = document.getElementById('win-window');
+      w.style.display = 'none';
+    }
+  </script>
+
+  <!-- You can find the sources of the game on the website gamebanana.com -->
 </body>
 </html>
